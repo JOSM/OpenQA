@@ -5,7 +5,17 @@
   <property name="java.lang.version" value="11" />
 
   <!-- edit the properties of this plugin in the file `gradle.properties` -->
-  <property file="${basedir}/gradle.properties"/>
+  <!--  The minimum JOSM version this plugin is compatible with (can be any numeric version) -->
+  <property name="plugin.main.version" value="19044"/>
+  <!--  The JOSM version this plugin is currently compiled against -->
+  <!--  Please make sure this version is available at https://josm.openstreetmap.de/download -->
+  <property name="plugin.compile.version" value="19044"/>
+  <property name="plugin.canloadatruntime" value="true"/>
+  <property name="plugin.author" value="Taylor Smock &lt;incoming+gokaart/JOSM_OpenQA@incoming.gitlab.com&gt;"/>
+  <property name="plugin.class" value="com.kaart.openqa.OpenQA"/>
+  <property name="plugin.icon" value="images/openqa.svg"/>
+  <property name="plugin.link" value="https://github.com/JOSM/OpenQA/"/>
+  <property name="plugin.description" value="OpenQA validation checker (supports Osmose and Keepright))"/>
 
   <!-- ** include targets that all plugins have in common ** -->
   <import file="../build-common.xml"/>
