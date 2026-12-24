@@ -6,5 +6,4 @@ import com.kaart.openqa.OpenQADataSet;
 /**
  * The dataset for KeepRight
  */
-public class KeepRightDataSet extends OpenQADataSet<Long, KeepRightNode> {
-}
+public class KeepRightDataSet extends OpenQADataSet<Long, KeepRightNode> {}

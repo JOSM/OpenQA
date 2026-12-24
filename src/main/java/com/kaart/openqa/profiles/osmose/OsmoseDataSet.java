@@ -8,5 +8,4 @@ import com.kaart.openqa.OpenQADataSet;
 /**
  * The dataset class for Osmose
  */
-public class OsmoseDataSet extends OpenQADataSet<UUID, OsmoseNode> {
-}
+public class OsmoseDataSet extends OpenQADataSet<UUID, OsmoseNode> {}
